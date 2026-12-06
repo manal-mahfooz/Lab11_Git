@@ -1,6 +1,4 @@
-
-
-\# Storage Estimator
+\# Student Storage Estimator
 
 
 
@@ -59,6 +57,4 @@ Transfer time: 3.33 minutes
 Author: Manal Mahfooz Raja
 
 Group: 04
-
-
 
